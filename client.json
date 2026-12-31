@@ -1,6 +1,7 @@
 {
+  "client_id": "https://raw.githubusercontent.com/chlove1990/fiverr-mcp-client/main/client.json",
   "client_name": "HenSo Fiverr Watcher",
-  "client_uri": "https://github.com/chlove1990",
+  "client_uri": "https://github.com/chlove1990/fiverr-mcp-client",
   "redirect_uris": ["http://localhost:38123/cb"],
   "token_endpoint_auth_method": "none",
   "grant_types": ["authorization_code", "refresh_token"],
